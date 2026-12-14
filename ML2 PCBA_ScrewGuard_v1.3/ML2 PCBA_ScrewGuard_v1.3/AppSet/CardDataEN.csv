@@ -1,0 +1,225 @@
+Class,Address,Name,Range,UNIT,State,Description
+C4.01,301,Drive type,0~100,-,1,--
+C1.39,39,Spontaneous pulse movement mode,0~32767,--,1,0=position，1=speed，2=torque
+C2.11,111,Fault detection,0~65535,--,1,--
+C1.06,6,The pull status,0~65535,--,0,Return to DIP switch IO status
+C1.07,7,Total number of external pulse inputs,0~32767,P,0,Read the number of received external command pulses
+C1.08,8,Total encoder feedback,0~32767,P,1,Read the number of received external feedback pulses
+C1.32,32,Running speed,0~10000,0.01rps,0,--
+C1.33,33,Acceleration,0~20000,r/s/s,1,--
+C1.34,34,stroke,0~65535,0.01r,1,--
+C1.35,35,Intermittent pause time,0~10000,ms,1,--
+C1.36,36,Number of runs,0~65535,pcs,1,--
+C1.37,37,Whether to reciprocate,0~1,--,0,0-No，1-Yes
+C1.38,38,Starting direction of movement,0~1,--,1,0-Opposite direction，1-Positive direction
+C3.08,208,Stepper motor stall detection,0~1,--,0,0-Close，1-Open
+C4.03,303,Motor resistance,0~1000,10mΩ,1,--
+C4.04,304,Motor inductance,0~1000,mH,1,--
+C4.10,310,Inertia identification,0~1,--,1,0-Stop，1-Open
+C4.13,313,Weight compensation percentage,0~100,%,0,--
+C4.14,314,friction compensation,0~1,--,1,0-Close，1Open
+C4.15,315,Positive Friction Compensation Percentage,0~100,%,1,--
+C4.16,316,Reverse friction compensation percentage,0~100,%,0,--
+C5.10,410,Open loop peak current,0~10000,mA,0,--
+C5.11,411,Open loop standby time,100~10000,ms,0,--
+C5.12,412,Open Loop Standby Current Percentage,0~100,%,0,--
+C6.05,505,Commanded Test Current for Current Loop Step Response,0~10000,1mA,0,--
+C6.47,547,Auto Notch,0~1,--,0,0-Close，1-Open
+C1.04,4,Pulse input mode,0~1,--,0,0-PUL/DIR(single pulse)，1-CW/CCW（double pulse）
+C1.05,5,Pulse edge selection,0~1,#VALUE!,0,0-rising edge，1-falling edge
+C2.00,100,Enable control level mode,0~1,--,0,0-high level，1-low level
+C2.01,101,Lock the shaft mode,0~1,--,0,0-Does not hold the shaft，1-Hold the shaft
+C2.02,102,Enable clear fault ,0~1,--,0,0-Close，1-Open
+C2.03,103,PEND output resistance state setting,0~1,--,0,0-high resistance，1-low resistance
+C2.04,104,PEND output port function,0~1,--,0,0-Output in place，1-Brake output
+C2.05,105,Position error value setting when in position,0~255,pulse,0,--
+C2.06,106,Position error software debounce delay when in place,0~255,ms,0,--
+C2.07,107,Whether the lower arm winding is short-circuited,0~1,--,0,0-No，1-Yes
+C2.08,108,Fault output resistance state setting,0~1,--,0,0-high resistance，1-low resistance
+C2.10,110,The lower 16 bits of the fault detection selection,0~65535,--,0,--
+C2.09,109,Fault output function selection,1~3,--,0,1-Alarm Output，2-Brake output，3-output in place
+C3.00,200,Relative position error alarm setting value,0~32767,0.01r,0,--
+C4.02,302,Bus voltage Vbus,0~1000,V,0,--
+C3.01,201,Overcurrent debounce times,0~50,pcs,0,--
+C3.02,202,Overvoltage value,0~500,V,0,--
+C3.03,203,Overvoltage detection time constant,0~200,100ms,0,--
+C3.04,204,Whether the undervoltage function is enabled,0~1,--,0,0-Close，1-Open
+C3.05,205,Undervoltage voltage setpoint,0~500,V,0,--
+C3.06,206,Braking resistor,0~1,--,0,0-Close，1-Open
+C3.07,207,Brake resistor voltage value,0~500,V,0,--
+C4.00,300,Electric batch type,0~100,--,0,--
+C4.05,305,Motor pole pairs,2~100,Opposite,0,--
+C4.06,306,Motor back EMF coefficient,0~32767,100mV/rps,0,--
+C4.07,307,Weakening coefficient 0,0~255,--,0,--
+C4.08,308,Weakening coefficient 1,0~255,--,0,--
+C4.09,309,stiffness,0~31,--,0,--
+C4.11,311,Inertia ratio,100~10000,%,0,--
+C4.12,312,Whether gravity compensation is enabled,0~1,--,0,0-Close，1-Open
+C5.00,400,Motion control mode selection,0~9,--,0,--
+C5.01,401,Open-loop and closed-loop mode selection,0~1,--,0,0-open loop，1-closed loop
+C5.02,402,Ramp time of power-on soft start,1~30000,100ms,0,--
+C5.03,403,Power-on soft-start hold time,1~30000,100ms,0,--
+C5.04,404,Shaft lock current for soft start at power on,0~100,100mA,0,--
+C5.05,405,Open loop holding current,0~100,100mA,0,--
+C5.06,406,Closed loop holding current,0~100,100mA,0,--
+C5.07,407,Closed loop maximum current,0~100,100mA,0,--
+C5.08,408,Closed-loop quiescent current,0~100,100mA,0,--
+C5.09,409,Whether the zero point is turned on when power on,0~1,--,0,0-Close，1-Open
+C6.00,500,Whether the auto-tuning of the current loop parameters is enabled,0~1,--,0,0-Close，1-Open
+C6.01,501,Current loop PI parameters,0~1,--,0,0-Close，1-Open
+C6.02,502,Current loop Kp,0~32767,--,0,--
+C6.03,503,Current loop Ki,0~32767,--,0,--
+C6.04,504,Current loop Kc,0~32767,--,0,--
+C6.06,506,Adjustment ratio of current loop gain in static,0~200,%,0,--
+C6.07,507,Adjustment ratio of current loop gain in motion,0~200,%,0,--
+C6.08,508,Type of position command filter,0~1,--,0,0-FIR，1-IIR
+C6.09,509,Command filtering,0~1,--,0,0-Close，1-Open
+C6.10,510,Filter time of command pulse,0~2000,0.05ms,0,--
+C6.11,511,MFC enabled,0~1,--,0,0-Close，1-Open
+C6.12,512,MFC automatically adjusts the frequency,0~1,--,0,0-Close，1-Open
+C6.13,513,Manual frequency for MFC,0~255,Hz,0,--
+C6.14,514,position error,0~6000,pulse,0,--
+C6.15,515,Relative position error after command filtering,0~6000,pulse,0,--
+C6.16,516,Relative position error after MFC,0~6000,pulse,0,--
+C6.17,517,Position error reference value of variable current,0~10000,pulse,0,--
+C6.18,518,Position Error Hysteresis of Variable Current,0~255,pulse,0,--
+C6.19,519,Position loop proportional gain,0~10000,--,0,P parameter of position loop PID
+C6.20,520,Speed loop proportional gain,0~10000,--,0,P parameter of speed loop PID
+C6.21,521,Speed loop integral gain,0~10000,--,0,I parameter of speed loop PID
+C6.22,522,Velocity feedforward,0~128,--,0,--
+C6.23,523,Torque feedforward,0~1000,--,0,--
+C6.24,524,Speed loop integral limiter,0~100,100mA,0,--
+C6.25,525,High-speed position loop proportional gain,0~10000,--,0,--
+C1.00,0,Command pulse resolution,200~51200,pulse,0,--
+C1.01,1,Encoder resolution,200~51200,--,0,"Default 1000 line encoder, 4 times frequency"
+C1.02,2,Motor running direction,0~1,0-CW，1-CCW,0,"0 - positive direction, 1 - negative direction"
+C1.03,3,Bandwidth selection,0~1,0-200KHz，1-300KHz,0,0-200KHz，1-300KHz
+C6.26,526,High speed speed loop proportional gain,0~10000,--,0,--
+C6.27,527,High speed speed loop integral gain,0~10000,--,0,--
+C6.28,528,The first gain of the position loop ratio,0~10000,--,0,--
+C6.29,529,The first gain of the speed loop ratio,0~10000,--,0,--
+C6.30,530,The first gain of the velocity loop integral,0~10000,--,0,--
+C6.31,531,The third gain of the position loop ratio,0~10000,--,0,--
+C6.32,532,The third gain of the speed loop ratio,0~10000,--,0,--
+C6.33,533,The third gain of the velocity loop integral,0~10000,--,0,--
+C6.34,534,Delay time for starting at zero command speed,0~255,1ms,0,--
+C6.35,535,Effective time of the 3rd gain hold,0~255,1ms,0,--
+C6.36,536,Relative position error of switching from 3rd gain to 1st gain,0~255,pulse,0,--
+C6.37,537,Debounce time for switching from 3rd gain to 1st gain,0~255,1ms,0,--
+C6.38,538,Delay time for the start of the integral term of the speed loop,0~10000,1ms,0,--
+C6.39,539,Position loop filter frequency,0~31,--,0,--
+C6.40,540,Speed loop filter frequency,0~31,--,0,--
+C6.41,541,Speed loop filter frequency at standstill,0~31,--,0,--
+C6.42,542,Speed loop filter frequency at high speed,0~31,--,0,--
+C6.43,543,Speed loop sampling filter frequency,0~31,--,0,--
+C6.44,544,Parameter to prevent stop overshoot,0~10000,--,0,--
+C6.45,545,Low-speed anti-resonance compensation coefficient,0~10000,--,0,--
+C6.46,546,Static Hand Push Vibration Suppression,0~1,--,0,0-Close，1-Open
+C6.48,548,Frequency of the first notch,0~2000,Hz,0,--
+C6.49,549,Width of the first notch,0~200,--,0,--
+C6.50,550,Depth of thefirst notch,0~100,--,0,--
+C6.51,551,Frequency of the second notch,0~2000,Hz,0,--
+C6.52,552,Width of the second notch,0~200,--,0,--
+C6.53,553,Depth of thesecond notch,0~100,--,0,--
+C7.00,700,Reserved700,0~32767,--,0,--
+C7.01,701,Reserved701,0~32767,--,0,--
+C7.02,702,Reserved702,0~32767,--,0,--
+C7.03,703,Reserved703,0~32767,--,0,--
+C7.04,704,Reserved704,0~32767,--,0,--
+C7.05,705,Reserved705,0~32767,--,0,--
+C7.06,706,Reserved706,0~32767,--,0,--
+C7.07,707,Reserved707,0~32767,--,0,--
+C7.08,708,Reserved708,0~32767,--,0,--
+C7.09,709,Reserved709,0~32767,--,0,--
+C7.10,710,Reserved710,0~32767,--,0,--
+C7.11,711,Reserved711,0~32767,--,0,--
+C7.12,712,Reserved712,0~32767,--,0,--
+C7.13,713,Reserved713,0~32767,--,0,--
+C7.14,714,Reserved714,0~32767,--,0,--
+C7.15,715,Reserved715,0~32767,--,0,--
+C7.16,716,Reserved716,0~32767,--,0,--
+C7.17,717,Reserved717,0~32767,--,0,--
+C7.18,718,Reserved718,0~32767,--,0,--
+C7.19,719,Reserved719,0~32767,--,0,--
+C7.20,720,Reserved720,0~32767,--,0,--
+C7.21,721,Reserved721,0~32767,--,0,--
+C7.22,722,Reserved722,0~32767,--,0,--
+C7.23,723,Reserved723,0~32767,--,0,--
+C7.24,724,Reserved724,0~32767,--,0,--
+C7.25,725,Reserved725,0~32767,--,0,--
+C7.26,726,Reserved726,0~32767,--,0,--
+C7.27,727,Reserved727,0~32767,--,0,--
+C7.28,728,Reserved728,0~32767,--,0,--
+C7.29,729,Reserved729,0~32767,--,0,--
+C7.30,730,Reserved730,0~32767,--,0,--
+C7.31,731,Reserved731,0~32767,--,0,--
+C7.32,732,Reserved732,0~32767,--,0,--
+C7.33,733,Reserved733,0~32767,--,0,--
+C7.34,734,Reserved734,0~32767,--,0,--
+C7.35,735,Reserved735,0~32767,--,0,--
+C7.36,736,Reserved736,0~32767,--,0,--
+C7.37,737,Reserved737,0~32767,--,0,--
+C7.38,738,Reserved738,0~32767,--,0,--
+C7.39,739,Reserved739,0~32767,--,0,--
+C7.40,740,Reserved740,0~32767,--,0,--
+C7.41,741,Reserved741,0~32767,--,0,--
+C7.42,742,Reserved742,0~32767,--,0,--
+C7.43,743,Reserved743,0~32767,--,0,--
+C7.44,744,Reserved744,0~32767,--,0,--
+C7.45,745,Reserved745,0~32767,--,0,--
+C7.46,746,Reserved746,0~32767,--,0,--
+C7.47,747,Reserved747,0~32767,--,0,--
+C7.48,748,Reserved748,0~32767,--,0,--
+C7.49,749,Reserved749,0~32767,--,0,--
+C7.50,750,Reserved750,0~32767,--,0,--
+C7.51,751,Reserved751,0~32767,--,0,--
+C7.52,752,Reserved752,0~32767,--,0,--
+C7.53,753,Reserved753,0~32767,--,0,--
+C7.54,754,Reserved754,0~32767,--,0,--
+C7.55,755,Reserved755,0~32767,--,0,--
+C7.56,756,Reserved756,0~32767,--,0,--
+C7.57,757,Reserved757,0~32767,--,0,--
+C7.58,758,Reserved758,0~32767,--,0,--
+C7.59,759,Reserved759,0~32767,--,0,--
+C7.60,760,Reserved760,0~32767,--,0,--
+C7.61,761,Reserved761,0~32767,--,0,--
+C7.62,762,Reserved762,0~32767,--,0,--
+C7.63,763,Reserved763,0~32767,--,0,--
+C7.64,764,Reserved764,0~32767,--,0,--
+C7.65,765,Reserved765,0~32767,--,0,--
+C7.66,766,Reserved766,0~32767,--,0,--
+C7.67,767,Reserved767,0~32767,--,0,--
+C7.68,768,Reserved768,0~32767,--,0,--
+C7.69,769,Reserved769,0~32767,--,0,--
+C7.70,770,Reserved770,0~32767,--,0,--
+C7.71,771,Reserved771,0~32767,--,0,--
+C7.72,772,Reserved772,0~32767,--,0,--
+C7.73,773,Reserved773,0~32767,--,0,--
+C7.74,774,Reserved774,0~32767,--,0,--
+C7.75,775,Reserved775,0~32767,--,0,--
+C7.76,776,Reserved776,0~32767,--,0,--
+C7.77,777,Reserved777,0~32767,--,0,--
+C7.78,778,Reserved778,0~32767,--,0,--
+C7.79,779,Reserved779,0~32767,--,0,--
+C7.80,780,Reserved780,0~32767,--,0,--
+C7.81,781,Reserved781,0~32767,--,0,--
+C7.82,782,Reserved782,0~32767,--,0,--
+C7.83,783,Reserved783,0~32767,--,0,--
+C7.84,784,Reserved784,0~32767,--,0,--
+C7.85,785,Reserved785,0~32767,--,0,--
+C7.86,786,Reserved786,0~32767,--,0,--
+C7.87,787,Reserved787,0~32767,--,0,--
+C7.88,788,Reserved788,0~32767,--,0,--
+C7.89,789,Reserved789,0~32767,--,0,--
+C7.90,790,Reserved790,0~32767,--,0,--
+C7.91,791,Reserved791,0~32767,--,0,--
+C7.92,792,Reserved792,0~32767,--,0,--
+C7.93,793,Reserved793,0~32767,--,0,--
+C7.94,794,Reserved794,0~32767,--,0,--
+C7.95,795,Reserved795,0~32767,--,0,--
+C7.96,796,Reserved796,0~32767,--,0,--
+C7.97,797,Reserved797,0~32767,--,0,--
+C7.98,798,Reserved798,0~32767,--,0,--
+C7.99,799,Reserved799,0~32767,--,0,--
+C2.12,112,Filter time of input IO,0~65535,62.5us,0,--
+C1.60,60,Receive timeout,0~32767,ms,0,--

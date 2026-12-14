@@ -1,0 +1,23 @@
+ML2 PCBA - ScrewUI + ScrewGuard v1.3
+
+ScrewUI.exe = BAN GOC cua hang (khong sua).
+MO CHUONG TRINH BANG: ScrewUI_Guard.exe  (tao shortcut cho file nay).
+Mo truc tiep ScrewUI.exe = ban goc, KHONG co bao ve/mat khau/report/Control Limit.
+
+NANG CAP TU v1.2: chi chep de ScrewUI_Guard.exe va ScrewGuard.dll (config giu nguyen).
+
+CAI LEN MAY DANG CHAY:
+  - Copy 3 file: ScrewUI_Guard.exe, ScrewUI_Guard.exe.config, ScrewGuard.dll
+    vao thu muc chuong trinh (cung cho voi ScrewUI.exe).
+  - Neu may dang dung ScrewUI.exe da va (v1.0/v1.1): chep ScrewUI.exe goc trong goi nay de len.
+  - KHONG chep de AppSet (ban chup 04/11/2026).
+
+SHA-256:
+  ScrewUI.exe       2b4bb58a511585b8a8e1bcda7d7ebb57daedcc09c64a9ca4d47400a3ee1b5412 (goc)
+  ScrewUI_Guard.exe 13281c2e454da64a9effeffd3cf514fb9b8b20b6d7b188b70bed2c54929b68db
+  ScrewGuard.dll    beb7c6ea67b04233b585476a3407810dd485becb74f09cfa0ff4f3dc33e074c1
+
+Loi 0x80131515 'Cannot load ScrewUI.exe': phai co file ScrewUI_Guard.exe.config ban moi
+(co dong loadFromRemoteSources). Hoac: chuot phai file zip > Properties > Unblock roi giai nen lai.
+
+Chi tiet: HUONG_DAN_ScrewGuard.md

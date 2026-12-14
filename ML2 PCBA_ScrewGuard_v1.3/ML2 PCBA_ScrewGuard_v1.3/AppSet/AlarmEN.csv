@@ -1,0 +1,42 @@
+No,Name,Level,Reason
+1,Floating,Ordinary,"The specified lower limit of travel is not reached, and the target torque is reached"
+2,Screw loosen,Severely ,"Reached the upper limit of the specified stroke, but did not reach the target torque"
+O,Overcurrent,Severely ,"There is a short circuit in the motor line or power line, or the power supply voltage fluctuates greatly"
+4,Overvoltage,Severely ,The supply voltage exceeds the normal voltage range of the controller
+5,Undervoltage,Severely ,The supply voltage is lower than the normal voltage range of the controller
+6,Speed,Severely ,"There are obstacles on both sides, or the target speed exceeds 1800rpm"
+7,Overheating,Severely ,Obstacles in motion
+8,Inversion not in place,Severely ,Obstacles encountered in reverse motion
+9,Position deviation is too large,Severely ,"When obstacles are encountered during exercise, is the line connected?"
+10,Device disconnection,Severely ,Motor disconnection
+11,Torque deviation is too large,Severely ,The screw does not match 
+12,Loosening failed,Ordinary,The loosening action does not meet the preset conditions
+13,,,
+14,,,
+15,,,
+16,,,
+17,,,
+18,,,
+19,,,
+20,,,
+21,,,
+22,,,
+23,,,
+24,,,
+25,,,
+26,,,
+27,,,
+28,,,
+29,,,
+30,,,
+31,,,
+32,Trial timeout,Severely ,Controller is locked; contact manufacturer
+33,,,
+34,,,
+35,,,
+36,,,
+37,,,
+38,,,
+39,,,
+40,,,
+41,,,
